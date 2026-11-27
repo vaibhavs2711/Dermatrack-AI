@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch & YOLO temporary runs
+runs/detect/
+test_output_verified.jpg
+
+# Environments & IDE
+.vscode/
+.idea/
+*.swp
+*.swo

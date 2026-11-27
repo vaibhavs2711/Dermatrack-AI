@@ -1,0 +1,7 @@
+names:
+- Acne_Lesion
+nc: 1
+path: D:/CODES/Derma/data/quick_sample
+test: test/images
+train: train/images
+val: valid/images

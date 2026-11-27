@@ -1,0 +1,12 @@
+{
+    "model_architecture": "YOLOv8 Nano (Fine-tuned)",
+    "num_classes": 1,
+    "class_name": "Acne_Lesion",
+    "epochs_trained": 3,
+    "imgsz": 320,
+    "precision": 0.1342492387941038,
+    "recall": 0.5159235668789809,
+    "mAP50": 0.17469187782509224,
+    "mAP50_95": 0.06093127282336086,
+    "fitness": 0.06093127282336086
+}
